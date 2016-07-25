@@ -1,0 +1,5 @@
+The e-NABLE Community is an amazing group of individuals from all over the world who are using their 3D printers to create free 3D printed hands and arms for those in need of an upper limb assistive device.
+
+They are people who have put aside their political, religious, cultural and personal differences – to come together and collaborate on ways to help improve the open source 3D printable designs for hands and arms for those who were born missing fingers or who have lost them due to war, disease or natural disaster.
+
+The e-NABLE Community is made up of  teachers, students, engineers, scientists, medical professionals, tinkerers, designers, parents, children, scout troops, artists, philanthropists, dreamers, coders, makers and every day people who just want to make a difference and help to “Give The World A Helping Hand.”
